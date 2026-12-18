@@ -4,8 +4,9 @@ sakinah-handoff-prompt.md
 docs/
 
 # Generated index — rebuild with: python backend/build_index.py
-data/embeddings.npy
-data/embedding_ids.json
+# Committed for deployment; rebuild locally after corpus changes.
+# data/embeddings.npy
+# data/embedding_ids.json
 
 # Python
 __pycache__/
