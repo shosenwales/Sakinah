@@ -14,6 +14,7 @@ from pydantic import BaseModel
 from safety import check as safety_check
 from retrieval import retrieve
 from compose import compose
+from greeting import check as greeting_check
 
 ROOT = pathlib.Path(__file__).parent.parent
 FRONTEND_DIR = ROOT / "frontend"
@@ -39,6 +40,10 @@ def chat(req: ChatRequest):
     crisis = safety_check(req.message)
     if crisis:
         return crisis
+
+    greeting = greeting_check(req.message)
+    if greeting:
+        return greeting
 
     retrieved = retrieve(req.message, top_k=3)
     result = compose(retrieved)
