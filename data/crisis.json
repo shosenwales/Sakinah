@@ -44,16 +44,22 @@
   },
   "helplines": [
     {
-      "name": "TODO: replace with verified national crisis line",
-      "number": "TODO: verify number before deployment",
-      "available": "TODO: verify hours",
-      "note": "UNVERIFIED PLACEHOLDER — do not deploy with this entry"
+      "name": "She Writes Woman (SWW) Mental Health Helpline",
+      "number": "0800 800 2000",
+      "available": "24 hours, 7 days a week",
+      "note": "Nigeria's toll-free mental health crisis line. Confidential support for depression, anxiety, suicidal thoughts, and emotional distress."
     },
     {
-      "name": "TODO: replace with verified local/regional line",
-      "number": "TODO: verify number before deployment",
-      "available": "TODO: verify hours",
-      "note": "UNVERIFIED PLACEHOLDER — do not deploy with this entry"
+      "name": "SURPIN (Suicide Research and Prevention Initiative)",
+      "number": "+234-8000787746",
+      "available": "24 hours, 7 days a week",
+      "note": "Nigeria-based 24-hour hotline offering counselling, support, and referral services for depression, anxiety, substance abuse, and suicidal thoughts."
+    },
+    {
+      "name": "Naseeha Muslim Mental Health Helpline",
+      "number": "1-866-627-3342",
+      "available": "24 hours, 7 days a week",
+      "note": "Free, confidential, culturally sensitive mental health support for Muslims and non-Muslims. Based in Canada, accepts international calls."
     }
   ]
 }

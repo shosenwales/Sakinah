@@ -17,7 +17,7 @@ from retrieval import retrieve
 
 THEME_QUERIES = [
     ("I feel so anxious and cannot stop worrying", "anxiety"),
-    ("I am grieving and struggling with loss", "loss"),
+    ("I lost someone close to me", "loss"),
     ("I want to be more grateful for what I have", "gratitude"),
     ("I feel hopeless and need hope", "hope"),
     ("I find it hard to be patient", "patience"),

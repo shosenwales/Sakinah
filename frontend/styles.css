@@ -668,6 +668,69 @@ a:hover { color: var(--teal); }
 }
 
 /* ==========================================================================
+   Responsive — small screens
+   ========================================================================== */
+
+@media (max-width: 480px) {
+  .welcome {
+    padding: var(--space-10) var(--space-4) var(--space-4);
+  }
+
+  .welcome__headline {
+    font-size: 26px;
+  }
+
+  .welcome__sub {
+    font-size: var(--text-sm);
+  }
+
+  .chat__messages {
+    padding: var(--space-3) var(--space-3);
+  }
+
+  .bubble {
+    max-width: 90%;
+    padding: var(--space-2) var(--space-3);
+    font-size: var(--text-sm);
+  }
+
+  .bot-stack {
+    max-width: 92%;
+  }
+
+  .verse-card {
+    max-width: 92%;
+    padding: var(--space-3) var(--space-4);
+  }
+
+  .verse-card__arabic {
+    font-size: 19px;
+  }
+
+  .verse-card__translation {
+    font-size: var(--text-micro);
+  }
+
+  .crisis-notice {
+    max-width: 94%;
+    padding: var(--space-4);
+  }
+
+  .composer {
+    padding: var(--space-2) var(--space-3);
+  }
+
+  .starters {
+    padding: 0 var(--space-3);
+  }
+
+  .starter-chip {
+    font-size: var(--text-micro);
+    padding: var(--space-1) var(--space-3);
+  }
+}
+
+/* ==========================================================================
    Screen visibility helpers
    ========================================================================== */
 
